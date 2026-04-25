@@ -1,0 +1,95 @@
+You are a senior frontend designer and React developer.
+
+I want you to redesign my personal media tracking app to feel UNIQUE, PERSONAL, and visually striking.
+
+The app belongs to someone named Rachad, and it should feel like a personal curated digital space — not a generic AI-generated app.
+
+## Core direction
+
+The design should feel like a mix of:
+- Pinterest (masonry layout, dynamic grid)
+- Letterboxd (media-focused, dark aesthetic)
+- A personal digital journal
+
+## Visual identity
+
+- Dark mode ONLY
+- Warm accent color (orange / amber / gold tones)
+- Soft gradients, not flat colors
+- Cinematic and cozy atmosphere
+
+## Layout (IMPORTANT)
+
+- Use a MASONRY GRID (like Pinterest)
+  → cards of different heights
+  → visually dynamic layout (NOT uniform grid)
+
+- Cards should feel alive:
+  - subtle hover zoom
+  - gradient overlay on images
+  - smooth transitions
+
+## Card design
+
+Each media card should include:
+- Cover image (full card background)
+- Title (bottom overlay)
+- Rating (stylized, not basic text)
+- Favorite button (floating, top corner)
+
+Make cards feel like collectible items, not simple UI blocks.
+
+## Personal touch (IMPORTANT)
+
+Add elements that make it feel like Rachad's space:
+
+- A welcome header:
+  "Rachad’s Vault" or "Rachad’s Archive"
+
+- Optional tagline:
+  "A collection of stories, sounds, and worlds"
+
+- Subtle UI personality:
+  - soft glow effects
+  - smooth animations
+  - slightly artistic vibe (not corporate)
+
+## Interactions
+
+- Smooth hover animations (scale + shadow + glow)
+- Animated filtering (no reload)
+- Search bar with modern glass effect (blur background)
+- Favorite toggle with animation
+
+## UI Details
+
+- Rounded cards (xl)
+- Glassmorphism for controls (blur + transparency)
+- Custom scrollbar
+- Clean spacing (breathing UI)
+
+## Code requirements
+
+- React + Vite
+- Tailwind CSS
+- Use reusable components
+- Clean structure
+
+## Important
+
+DO NOT generate a generic dashboard UI.
+
+This must feel like:
+→ a curated, aesthetic, personal media space
+→ something someone would actually enjoy using daily
+
+Focus heavily on:
+- layout
+- animations
+- visual identity
+
+## Bonus (if possible)
+
+- Add subtle entrance animation for cards
+- Add “recently added” horizontal scroll section
+- Add mood-based categories later (optional)
